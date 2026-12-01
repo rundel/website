@@ -10,7 +10,8 @@ This is a personal academic website built using Hugo with a modified Academic th
 
 - `make` or `hugo` - Build the static site to `public/` directory
 - `make open` - Build and open the site locally in browser
-- `make push` - Build and deploy to remote server (requires SSH access to monster.stat.duke.edu)
+
+Deployment is handled only by GitHub Actions (see below). The old Duke page (`www2.stat.duke.edu/~cr173/`) is just a static redirect to https://rundel.github.io/; its old course directories (`Sta*_*`), `data/`, and `datafest/` are still hosted there and linked from the prev_teaching pages.
 
 ## Architecture
 
